@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #64b5f6;
+  --primary-dark: #42a5f5;
+  --secondary-color: #81c784;
+  --accent-color: #90caf9;
+  --accent-color-2: #a5d6a7;
+  --accent-color-3: #ce93d8;
+  --text-primary: #ffffff;
+  --text-secondary: #b0bec5;
+  --bg-primary: #0a0e1a;
+  --bg-secondary: #151b2e;
+  --bg-dark: #000000;
+  --border-color: rgba(100, 181, 246, 0.2);
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.7), 0 4px 6px -2px rgba(0, 0, 0, 0.5);
+  --gradient-1: linear-gradient(135deg, #64b5f6 0%, #90caf9 50%, #81c784 100%);
+  --gradient-2: linear-gradient(135deg, #81c784 0%, #a5d6a7 50%, #90caf9 100%);
+  --gradient-3: linear-gradient(135deg, #ce93d8 0%, #90caf9 50%, #64b5f6 100%);
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  background: var(--bg-primary);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
