@@ -45,7 +45,7 @@ const Projects = () => {
       tags: ["PyTorch", "Deep Learning", "BVH", "Computer Vision"],
       icon: "fas fa-running",
       gradient: "gradient-3",
-      github: "#",
+      github: "https://github.com/RahulV2478/gen_vis_assignment_3",
       live: "#"
     },
     {
@@ -54,7 +54,7 @@ const Projects = () => {
       tags: ["Python", "Pandas", "NumPy", "Algorithmic Trading"],
       icon: "fas fa-chart-line",
       gradient: "gradient-4",
-      github: "#",
+      github: "https://github.com/sraghauv/imc-prosperity",
       live: "#"
     }
   ];

@@ -48,7 +48,7 @@ const AllProjects = () => {
       tags: ["PyTorch", "Deep Learning", "BVH", "Computer Vision"],
       icon: "fas fa-running",
       gradient: "gradient-3",
-      github: "#",
+      github: "https://github.com/RahulV2478/gen_vis_assignment_3",
       live: "#"
     },
     {
@@ -57,16 +57,7 @@ const AllProjects = () => {
       tags: ["Python", "Pandas", "NumPy", "Algorithmic Trading"],
       icon: "fas fa-chart-line",
       gradient: "gradient-3",
-      github: "#",
-      live: "#"
-    },
-    {
-      title: "PintOS Kernel",
-      description: "Implemented a multithreaded kernel with scheduling and synchronization primitives. Extended the OS to support user programs, including system call handling and virtual memory for isolation.",
-      tags: ["C", "Operating Systems", "Kernel Development"],
-      icon: "fas fa-microchip",
-      gradient: "gradient-1",
-      github: "#",
+      github: "https://github.com/sraghauv/imc-prosperity",
       live: "#"
     }
   ];
